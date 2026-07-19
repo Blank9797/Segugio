@@ -1,0 +1,16 @@
+{
+  "name": "segugio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Intelligence locale: scraping multiagente con Ollama e report consultabili",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "express": "^4.19.2",
+    "pdf-parse": "^2.4.5"
+  }
+}

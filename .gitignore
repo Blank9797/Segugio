@@ -1,0 +1,9 @@
+# dipendenze
+node_modules/
+
+# dati utente (missioni, cassaforte, cache, feed, sorveglianze, podcast)
+data/
+
+# sistema
+.DS_Store
+*.log
